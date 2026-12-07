@@ -5,7 +5,7 @@
     <link>https://grosjean1.github.io/publication-type/2/</link>
       <atom:link href="https://grosjean1.github.io/publication-type/2/index.xml" rel="self" type="application/rss+xml" />
     <description>2</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 01 Jan 2024 00:00:00 +0000</lastBuildDate>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Sun, 30 Aug 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://grosjean1.github.io/media/icon_hua2ec155b4296a9c9791d015323e16eb5_11927_512x512_fill_lanczos_center_3.png</url>
       <title>2</title>
@@ -13,9 +13,25 @@
     </image>
     
     <item>
+      <title>A doubly reduced approximation for the solution to PDEs based on a domain truncation and a reduced basis method: Application to Navier-Stokes equations (preprint)</title>
+      <link>https://grosjean1.github.io/publication/publi2/</link>
+      <pubDate>Sun, 30 Aug 2026 00:00:00 +0000</pubDate>
+      <guid>https://grosjean1.github.io/publication/publi2/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>An in-silico approach to meniscus tissue regeneration: Modeling, numerical simulation, and experimental analysis</title>
+      <link>https://grosjean1.github.io/publication/publi6/</link>
+      <pubDate>Mon, 09 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://grosjean1.github.io/publication/publi6/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>Error estimate of the non-intrusive reduced basis two-grid method applied to sensitivity analysis (M2AN)</title>
       <link>https://grosjean1.github.io/publication/publi4/</link>
-      <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
       <guid>https://grosjean1.github.io/publication/publi4/</guid>
       <description></description>
     </item>

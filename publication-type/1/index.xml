@@ -5,12 +5,20 @@
     <link>https://grosjean1.github.io/publication-type/1/</link>
       <atom:link href="https://grosjean1.github.io/publication-type/1/index.xml" rel="self" type="application/rss+xml" />
     <description>1</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 21 Aug 2023 00:00:00 +0000</lastBuildDate>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Tue, 10 Sep 2024 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://grosjean1.github.io/media/icon_hua2ec155b4296a9c9791d015323e16eb5_11927_512x512_fill_lanczos_center_3.png</url>
       <title>1</title>
       <link>https://grosjean1.github.io/publication-type/1/</link>
     </image>
+    
+    <item>
+      <title>Cell seeding dynamics in a porous scaffold material designed for meniscus tissue regeneration</title>
+      <link>https://grosjean1.github.io/publication/publi7/</link>
+      <pubDate>Tue, 10 Sep 2024 00:00:00 +0000</pubDate>
+      <guid>https://grosjean1.github.io/publication/publi7/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>A mathematical model for meniscus cartilage regeneration (PAMM)</title>

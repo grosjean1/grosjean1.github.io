@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://grosjean1.github.io/publication-type/2/</loc>
+    <lastmod>2026-08-30T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://grosjean1.github.io/publication/publi2/</loc>
+    <lastmod>2026-08-30T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://grosjean1.github.io/publication_types/</loc>
+    <lastmod>2026-08-30T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://grosjean1.github.io/publication/</loc>
+    <lastmod>2026-08-30T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
     <loc>https://grosjean1.github.io/event/</loc>
     <lastmod>2026-06-24T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -14,8 +30,16 @@
     <lastmod>2026-06-18T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
+    <loc>https://grosjean1.github.io/publication/publi6/</loc>
+    <lastmod>2026-03-09T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
     <loc>https://grosjean1.github.io/talk/seminaire-irma-strasbourg/</loc>
     <lastmod>2025-03-04T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://grosjean1.github.io/publication/publi4/</loc>
+    <lastmod>2025-01-01T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://grosjean1.github.io/teaching/ensta_ms13/</loc>
@@ -110,28 +134,20 @@
     <lastmod>2024-09-24T14:59:19+02:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
+    <loc>https://grosjean1.github.io/publication-type/1/</loc>
+    <lastmod>2024-09-10T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://grosjean1.github.io/publication/publi7/</loc>
+    <lastmod>2024-09-10T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
     <loc>https://grosjean1.github.io/post/notebook2/</loc>
     <lastmod>2024-09-05T22:05:54+02:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://grosjean1.github.io/post/notebook1/</loc>
     <lastmod>2024-09-05T22:02:43+02:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://grosjean1.github.io/publication-type/3/</loc>
-    <lastmod>2024-06-10T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://grosjean1.github.io/publication/publi7/</loc>
-    <lastmod>2024-06-10T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://grosjean1.github.io/publication_types/</loc>
-    <lastmod>2024-06-10T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://grosjean1.github.io/publication/</loc>
-    <lastmod>2024-06-10T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://grosjean1.github.io/talk/seminaire-idefix-ensta-2024/</loc>
@@ -142,24 +158,12 @@
     <lastmod>2024-03-14T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
-    <loc>https://grosjean1.github.io/publication/publi6/</loc>
-    <lastmod>2024-03-09T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
     <loc>https://grosjean1.github.io/talk/seminaire-lamfa/</loc>
     <lastmod>2024-01-29T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://grosjean1.github.io/talk/seminaire-interne-m3disim-inria/</loc>
     <lastmod>2024-01-25T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://grosjean1.github.io/publication-type/2/</loc>
-    <lastmod>2024-01-01T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://grosjean1.github.io/publication/publi4/</loc>
-    <lastmod>2024-01-01T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://grosjean1.github.io/publication/publi3/</loc>
@@ -172,10 +176,6 @@
   </url><url>
     <loc>https://grosjean1.github.io/talk/spp2311-kick-off/</loc>
     <lastmod>2023-09-12T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://grosjean1.github.io/publication-type/1/</loc>
-    <lastmod>2023-08-21T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://grosjean1.github.io/publication/publi5/</loc>
@@ -212,10 +212,6 @@
   </url><url>
     <loc>https://grosjean1.github.io/talk/spp2311-kick-off/</loc>
     <lastmod>2022-05-23T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://grosjean1.github.io/publication/publi2/</loc>
-    <lastmod>2022-02-01T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://grosjean1.github.io/talk/workshop-mathematics-of-high-performance-computing/</loc>
